@@ -1,0 +1,66 @@
+==========================================================
+  FOTOS DO SITE — como trocar / atualizar
+==========================================================
+
+As fotos REAIS da clínica já estão aqui e em uso no site.
+Para trocar qualquer uma, basta substituir o arquivo por outro
+com o MESMO nome (mantém tudo funcionando).
+
+----------------------------------------------------------
+  NOSSA EQUIPE
+----------------------------------------------------------
+  equipe-renan.jpg       -> Dr. Renan (Médico Veterinário)
+  equipe-gabriele.jpg    -> Gabriele (Médica Veterinária)
+  (nomes/cargos ficam em src/lib/clinic.js -> lista TEAM)
+
+----------------------------------------------------------
+  GALERIA "NOSSA ESTRUTURA"
+  (cards com ÁLBUM: a 1ª foto é a CAPA; o resto abre no clique)
+----------------------------------------------------------
+  fachada.jpg            -> Fachada
+
+  recepcao-loja.jpg      -> Recepção & Loja
+
+  sala-espera.jpg        -> Sala de Espera
+
+  CONSULTÓRIO (álbum)
+    consultorio.jpg (capa), consultorio-3.jpg
+
+  LABORATÓRIO (álbum)
+    laboratorio-1.jpg (capa) ... laboratorio-6.jpg
+
+  CENTRO CIRÚRGICO (álbum)
+    centro-cirurgico-1.jpg (capa) ... centro-cirurgico-6.jpg
+    + centro-cirurgico.jpg
+
+  ANESTESIA & MONITORAMENTO (1 foto)
+    anestesia.jpg
+
+  INTERNAÇÃO (álbum)
+    internacao-1.jpg (capa) ... internacao-6.jpg
+
+  BANHO & TOSA (álbum)
+    banho-tosa-1.jpg (capa) ... banho-tosa-6.jpg
+
+----------------------------------------------------------
+  ODONTOLOGIA — ANTES & DEPOIS (limpeza de tártaro)
+----------------------------------------------------------
+  antes-depois-antes.jpg   -> foto "Antes" (com tártaro)
+  antes-depois-depois.jpg  -> foto "Depois" (dentes limpos)
+
+----------------------------------------------------------
+  SEÇÃO "NOSSA HISTÓRIA"
+----------------------------------------------------------
+  clinica-ambiente.jpg   -> foto da veterinária com os filhotes
+
+----------------------------------------------------------
+  DICAS
+----------------------------------------------------------
+  • Para trocar a CAPA de um álbum, substitua o arquivo "-1"
+    (ou o nome marcado como "capa" acima).
+  • A ordem das fotos e quais cards têm álbum ficam em
+    src/lib/clinic.js (lista FACILITY, campo "gallery").
+  • Antes de subir foto nova, comprima em https://squoosh.app
+    (deixe < 300 KB). As atuais já estão otimizadas.
+  • O herói (coração 3D dourado) é um elemento de marca exclusivo.
+==========================================================
